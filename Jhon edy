@@ -1,0 +1,20 @@
+pertama 
+aktifkan WLAN 1  trus klik WLAN ubah mode ke station 
+lalu kita scan dulu wifi mana yg kita hubungkan 
+trus apply, oke 
+habis itu ke security profile ubah name nya opsional
+mode nya kita ganti jadi dynamics keys 
+aktifkan wpa sok dan wpa spk2 
+masukan sandi dari wifi yg kita tangkap tadi 
+trus apply, ok. 
+masuk lagi ke WLAN 1 ubah security profile, ubah security profile jadi username yg kita buat tadinya
+buat ip laptop :klik ip isi ip sesuai apa yg mau di isi, dan sesuaikan dengan ether yg yg masuk 
+trus ke DHCP client pilih WLAN 1 sebagai sumber internet yg telah kita tangkap 
+tunggu sampai bound 
+nah bisa juga kita tes apakah sudah masuk internet ke mikrotik dengan ping 8.8.8.8
+trus ke DHCP server, setup pilih ether2 untuk memasukan sumber internet ke laptop, klik next
+sampai selesau. 
+trs ke NAT, pilih general, chain scrnat 
+out interface nya WLAN 1 
+actionnya Misquret
+nah selesai
